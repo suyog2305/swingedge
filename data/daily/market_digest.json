@@ -1,69 +1,70 @@
 {
  "schema": "swingedge-market-digest/1",
- "for": "2026-12-20",
- "at": "2026-12-20T07:45+0530",
+ "for": "2026-12-21",
+ "at": "2026-12-21T07:45+0530",
  "by": "Claude routine",
- "headline": "Sensex and Nifty closed at their lowest in nearly 3 months while oil logged its biggest weekly gain in two months",
+ "headline": "Sensex and Nifty hit fresh records as the rupee rose to a 5-week high; Iran shipping attacks keep Brent near $90",
  "points": [
   {
-   "t": "Sensex and Nifty closed at their lowest levels in nearly three months, with IT and metal stocks sliding; another headline reports a 448-point Sensex surge with Nifty above 25,966, so the reports conflict on direction.",
-   "why": "Weak domestic tape and IT and metal selling frame the start of the next week for Indian equities.",
+   "t": "Sensex and Nifty hit a new record and the rupee reached a 5-week high.",
+   "why": "A firmer rupee and record index levels point to supportive foreign flows and a calmer currency driver.",
    "refs": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2NiaE1ta2pRM1FXT3k1YkdoQWNMOUtVWEotcTU5RC1kdHJiVkNMdldZUDJtZWtHbnYybUg4NEFNdWFrZTNyTGxkVjRaaFRRdDdOamx5TEVmdERKWV9vY1A1SnVhYVRxX2JiNFBVd1F3RF9SYXpSRjVqWG1ock5EQ2kwMk5hcU9TdlowaDRWaUFVZnhLRTB1WEZzRU1oM0ZwakRRZDU4bUkxTnduTnhQR1RxYWV4Ui1Jdjg2cmNmU0ZlUU14bFRGRGRrcTRwV2t5bFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTZoSEtGaXNELVBMMFhGYXFpV1lWLU1ONm9vMGRHRURjbGxRMlBJVFNhNl83cUV0V0pIZ3V4SzNiNFdmTjNHUS1UUWtVV18yVS05T1hUNGtGRnYzdWQ4UVhqZEJTbm5YQzJBNnJnTzBRTnh2aGwwanZ6X19qLW5lQ2JFakdMdw?oc=5"
+    "https://news.google.com/rss/articles/CBMitgJBVV95cUxOMFowdjFESFh2YTlFU3JkWGFxVVFlaGp4R0djU0N1cmFWdmF1UWtMeHRKNmlLWmR0RVp1clNra01kak5rUl8zMXRocTcwaTNIdVRMcXJ0UXJ0VVY1N2dTRkZSVlg4emtMU2c4NzJfZUZsa3VsajMwUWNRZGlMS2NrSHJSRF9DUG96Mm9uR1oxM05xMFlQaG43ZEdXeFhWQkYwZTliT3JvQWo4enlJZDY3Q216S3YtbGpsUFZIM25pUmExZF96Znc3YjZ1N0tNVGFXTWFkaTZCbzNqMFlHd3hmNlVDdjRFZlVZUWktVnRBeUE4VDdITFBvVURxMHUybTlsZnI0aTIzdXBJNHBELVZQMHRKZm5NY0JuM1VCMl9VaDRnbjFEYzhqVjNOZlVEYmRYNkRuYmtB?oc=5"
    ]
   },
   {
-   "t": "Oil posted its biggest weekly gain in two months as Iran and the Houthis widened attacks, with Brent up about 4.8% to 6% on the week.",
-   "why": "Higher crude raises India's import bill and inflation risk and weighs on oil marketers.",
+   "t": "RBI will inject Rs 1 lakh crore into the banking system via a VRR auction on December 21, while banks ask RBI to free up funds under FERR amid a liquidity crunch.",
+   "why": "Tight system liquidity bears on bank funding costs and credit-sensitive sectors.",
    "refs": [
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRk9raXFJZmk1R2RaZDJEYVotdldrWGIzSV82Ni1pN2hpN0pMTk9MTEdCaFJ5ck5ZVTg1QUl4VUxDeVpYMXB4V05FbjRBdjdzVldvcUpzMWNZMWpxeGhfckxPdEJFSlZzdEVJMlhpMmtkc0xtamlEUGhZN1FFanRzdFQ3T1J5UjVLaVZSbUNYeFpfQU1KZm1uRHd4c3JXZDkwNUtoUWItaDY1QUJJX0F1akRKaVRFWlhPc01RUGJzRkJWZTVKQng4V0pUZk5Rb1BfSC11NEZLMTJBbHJR?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s5ZjRyT20xRlFWZ0tKaUdPdGhZN1VfR2d4STAtUmZuRzA5SHp6VzNjZEpoUU93ZE1sb2swcmp3UG1WZHh6T044X3R2STZpdERUVmZSbkxhZE1nQllTWlFjZXFlMnhCZDNfMWlVUHhOUGdxMHUyV0xnbnpiR3RLYWVWREhUdjZvbm5QS1dR?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmlZU1Z1OFZWXzhWek9lRXZlLVp5VDl5N0JqQUZzZ2xORGdnS04zSVJWaGExVEphX3dMQnB4NFlxLXhFUTlwS05LOFR0QTRPNHpXOGlrYTZ4Yjg3Zmt5bkdYYzJNMHh4WkJ1N3pBWHFfMkxpdEZiZkl5Y2REeE1tQ0ljWVZPWEVoZTBIOUlxR3V3aVFwMWNqZzZxSQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUVROb0tLRGQyN25WSE1PMEJKM3FzeW5pUXpqM0RNY1hQSmVWckd3cGVRaE1xRy1QT0V2b0E5QmJLYTJXTDlkcm9tcC1xdTFLNzAtbDZaLXY1QXZpNTBKVEFlTlhFVTdTenBuSllfUWloZnZLQ3d0UERJYkFiQ2RaWWNRcVB2TjdBaU9MQVRQM1VDeHBHa1hDSUVsYmN1Nm9OdFhaTGxMNHFPRldSUlpuSTZBN3FqRnNtRkpORXlqcFd6OUlFTGF0V2NjNnpEV3Nta1NETTNaWTJ1Uk54akluRDlIcnfSAeoBQVVfeXFMT2dxTFdnWF92LXZWMjcxVVhIaHc4U1RoMkwzSExhYzgwY21SNmlpUDNmTERXaVZMaEt5VnpMcmFZWXQ4SFVaeVMyVG9WNnBDTWZ1ZmtCN19wdEpQVWFJSWxoaHZreEI1dHl5VmJESVNrYXRSNzJqWEpFNkN4THU1WE9BZHRycFhLOHpvcWMwSVg4bU9KUkE5V1dxa05jeW1XY0VHQU5BMGViZVBpUGROUEc1VE5nSGlmaEN2SW1hR3JMVmJlREZsRkxNa3VoT3N4dkdHcVRvXzdGTVFqTDdYeTBIQndGN1lmVElR?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWFkd0ZlLWRYTDkxaE5KcTlGWmhVSjZnRG5vanFCT0lBVnJVMzVZNmlLOUMxM3dFWlFiektYY2pjeTUxVjJZQjVqYl9fOEVvSWhWZy1FZWNjOS0zc1ZyNXdKb2trMlNWbFZsUlR1LTNlTDc3YWVGc0c5VWFabmhqMkJXeHAzWEQxOTJHMnNraFppcDBLZWpiTVlZMUc2SzdTSnhBc1JKYmJRRmNwdk1qdWJzRW5nU3QyV2UwcXE0elh5TExnbUtBXzM2NHRBakV6Qk14TzB5SjdtbWd5bFY1ZDYyTTVpQdIB6wFBVV95cUxPMUpZQ2Z1U0cxeUVVc0wtdGF4cElia21GMnk3Q2NJSnVkUW9VZ0J0aEozVlJkdjF0Z2xyQVpaamstTkN2V3Y0c2E2X1U1TFRBQ3lJNEF2MUtBZkxka29tMmt4RXZuYlllbmh5TGJRRF9ubk9iSHZKLW40YUl6eDdqTEVQQzltcmhzcTEtTko3YnlFOUZpX0FtR2JvTWw5ZzRJUDlQOHBLRlBQdk1Wd1RnTHcxTTNnTWRkQlBGZEY1OVAwUG1aSzY1dURhRzBqZzBWQTJfY3lVbG56NC1NMGg1MlFIZk1pcXpDZTFz?oc=5"
    ]
   },
   {
-   "t": "Fed's Beth Hammack signalled more rate hikes in 2027, and Trump suggested he wants to try again to fire Fed governor Cook.",
-   "why": "A hawkish Fed path and US yields influence foreign flows into Indian equities.",
+   "t": "Brent hovers near $90 as Iranian attacks on tanker and Middle East shipping keep supply fears alive.",
+   "why": "Crude is the main driver for India's import bill, inflation and oil marketers.",
    "refs": [
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUxraWdYaDdLTUFNXzBxU19Nb1MzYVNtakxGSkpFcEx0SmdGQnlscFUwb21ORTJpd3o1TlBrMy1WOG5tQk81TzN2OUdFam5LZ2VVUEIxaVk1M3ktaFBDMUhVaGtMOHVySnBHZHZIZkM1QkNfMDBHTkUtM28yUlhpV244NDd5UGpzdDJDNTU2ekpMV2JZbi01ZFpLOHQ5dGhQcFpXVF81YjEyMDliUzdPbmdZbFliSWJxTWxPa05FcFVRSEY0d2pCbnBxZzI2alFoSEhJME04aHVGaGNm0gHjAUFVX3lxTE5sTE5OQ1VkeWJyWmZ3dzE3WjVUYlBvT3pCVDJxSUxIX2syall2QUpHdC0zeFMxczZEeXR3dlZUbEh4UWhtY2FpVHJYSDdlMDM3c3BsdTJqcnA2cnpyaUs1eUs4Ukw5bTh4ZXE4VEZ0N1RoOEZBWTEzODhkVkxRWHcyMXNZYzRGdXZfVVd0bkFDdHVwVEczdmxGeWtvSVlpS1NKZE05dGFjb0VXc1hPMWYtREZkN1k2SEFJV0RTTFE1UUdxNHhDSW9wbzVhbkNrS041YXVoRkNqMTd6Tm1vWlZNMTQ0?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXNQS05LTFUzVjFTQ3pSQUZQVjg4d0N0empkTjBnRXNlQ1J0R1NpNEVDamE3dTdzdmdHbl9GTjlvVjAxczc1THlnLXJQX3dIcHF6ZXJQY2J1UXhhZXlraHJLSGM2SENlZnkwM0JFS2VEUkNKeWdDQzJ5Vjd4eVdJaHBOWGZUN056VEZsOFQyejg4WGdvYklJ?oc=5"
+    "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNjlYQlM5U1ZqQWo3dFRrVGx6U3kwTjdIanprby1VLVFTQWl4b2xjdER6VlZsOXNtbVZGUVBSeUo0YS1ubmwwcFpxS3pqN0tZcnJOaXpZQVZndHY5VkNLV2wyV1FWRF9nNTRXZHY1ejR2eWF4STY5TFJ6eEtvVkQ1ZDJNU0lnQTNmVEMyNGFwbkprWkRhTF9oRkYwZHRSLTM3NEdoSWRZaFFZUmNJLU8tb1V6akRDZUQwVU5PNGFNVlVJUkhES20xSktfRFRXQzMtdzQ3Ni15Ri1FalZ6eURTZGhyVjVEWkxMbWxJVE84THA1NWVsTjNvNkFnR2lBQnZpVXdhdXkzSE1RX1g3bjVZcW5jMNIBmwJBVV95cUxNYzQ0bWpZLWNLTDMySWwxYjBSUmVWUWpPcWFjUGtfNURFRTZDanI4ZU03djY5U2tNcW5OMlVpa2Rra2F6UW5FLWd6UTUtS2JOZC16NkhnM3lHcTkzLTBOc001TFhxZTh3bWNveUVocW90NkN4YWZjOU9TR0xmOURhaXJZN1NnMG50X3hlYzNpY3N2cHpFcmRUby1KdVF6M0hzS0RYU1Y4aDZSZFpGREFhY2d4SVRJd2lST1oyNWdyaVhSX0gzcldUNkthVEl1UnE5TGppcXROdzlCR0luOC1hc1U4aDUyUUZmOTFka1BaT1lJZEtnRHJvVXZYVGdfSFJLNFpLLWhkYk9KOWdXdzI4VXRJaUZyRHNlVW1F?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGZjQ3d4U01IeDdtNS11b0hzdFRtbGktTXI2WHNkaTFNOHM2aEp0azViT1c3YUFVM2pSZi0zVnJOV0dnMzliSUVIc0thWmNOSF9JcW9YYzNXcVV1Z3JfQzZackstQTlzMkRETjdoNjZjZmNBSlA1ZWFtNjBOZVluUFZzLUZSS0tUOE5RZHJpMUV1ODA2WUFz?oc=5"
    ]
   },
   {
-   "t": "The S&P 500 futures settled up 0.2% with the index 29 points from a correction, after a rebound that faltered.",
-   "why": "Wall Street's weakness is the overnight lead for Asian markets including India.",
+   "t": "Crude reversed gains on Monday on global supply and US PCE, and Goldman, JPMorgan and BofA see prices falling in 2027.",
+   "why": "Mixed oil signals mean volatility for oil marketers and upstream names.",
    "refs": [
-    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPR29mbjJrTEo5V1NGc19mVzE0RHB0cnV4QkRpRWl0MGx2TDQ2UlgzU0Q0UnRsb2xpS0dXSFFuM2JvLUhOSks5bWRNOV90ZjRSOVNvTkdFYUJDcGo2cndBdDBwWUtVSVhOUzZiY0F0aGYxNTdFYTAzYmNBcWhEaGVDYW84eXgxbXpoNEVnZjR1Sy1FUXpOaHpWSkh4enAtZDlQUEYwd3Q3d0pVOURiY1kwUndsUGhpSEwwOUJ3ZnhydFN4bno3QzFTTEpsX1o4TmR0bDdieXRqa2dYY2ExMGY3N3RNSHg2cDlUZGxVR3hNUHE5QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEJhZUdHdGxXQTRmYmsyUjFpV2lQMGlETHBYSDJMVnFmWjhGTmk0XzhzaXlnYU43eDBDRzN3aTAxZ1hGWTRkUktUT09NUlE2akswQnp6ckp0c2phRUlYVFdjSFpSSDNUeTRTMDBMQWlLOFNBZXhvZm5iMWFrN0J5aXQ2bGI3ZDFJWjV1Y05fSUlyRWF6RzFqTmZOcC1LTWtsWUZTSGY0UHRzUHZMN3N0UTBTNm9QTTl4Q2kzR2lQWEx1Z1lKSUwtRjVRWUxYanc?oc=5"
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOE9zSlFQNlU1bEV6SUZIOWUyeTFnVzlRX0VIYnltVlA4SlE1Z2x2a1B0TmFPbTctXzNwX3IzdnRfU0VOcTc3a3ZzUFU0ZHJqUzNNLW1taUR0Z1hPbTZPTVZBeG9xOWFScW5oYVc5cDR2dWpubEFIR0RlUHFTbjFkOWprclFrdVpSWUptNVkxUW5wVXU4VjJjY3JjbF94T09CejdDcXJFWXlKeXptbm9qcXhYeEJMVjdQZUNEbmtRLUk2M1R5MVZJ?oc=5",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdjhEYWRzTGVIVEJjZU1YVUtFSWZwUElMaEZtaVhiQlYyb2tscTlwVmVuUTZaNjQ0MWhkQVNVdXNTaE1BUkxXTFB1eDJmR3pWcm1vaTVIVUM0cTV6cnBvcDA5TllqZDZZUmlVcUdReEduWlp5LU9hSmM0ek5temRVaEtaSlpaakNhY1FhY3RndFZtYnc5amNLdXRsekNGRjVzNHRWdzc4VHZ1bUdSUlhKMmFOcFVCYjZUS3ljTFJOZW55allFdUsxc1NteFk3T1pMdnQ5aTBTWGplQ3Fma3VhNV91c0l4ZnFhYlNV?oc=5"
    ]
   },
   {
-   "t": "Black Box won a record USD 500 million hyperscaler order for a US data centre, and Cemindia Projects won a Rs 1,082 crore order from Dahej LNG Terminal.",
-   "why": "Large order wins show AI data-centre and energy-infrastructure demand reaching listed Indian companies.",
+   "t": "Markets put January Fed hike odds at 83.8%, and US yields edged up as traders weigh the hike path.",
+   "why": "Higher US yields and a hiking Fed can pull foreign money away from Indian equities and pressure the rupee.",
    "refs": [
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd0U0MU85cWlRRHNfbTlUcktwU0FSQnlJeFc4cXlpZUlmSVo3U19VODZQdVdNNHo1V1kybzNEbHRNeXVZRzhWdTlUa3RfQXh5Y0lzRG5nQ1VDTmJRNTJhWEo1R3NkU0Y3NzVRYlluMmc3Yk5Gc2U0TU1pNndGVlVIRDlIbmI5NjJEbXowV1h2aE9KRmZ1YndrUzR6NlluQnltQlpXbTY2T0tCNjlMUnllWERFSFFCb2YxYmhTVERvUnJIal9iMUpucXJLNThsVEJIa1hFQWljSEpDMVQ4Qkd6UlV2OHNtUVhrLXRYcnhDLTlobGFfOGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZGdsZXRlQ0hyaS14dmVLdF9BVXdzYWVreVFPWE55SDI5enBEOEtMdlFfbENTbHV5RTBwTnZMN0FGblZMZ2psOWxCdFlyeER2TXJVREl3X3ByLWU3U3FpWmJlNGtmd3BYUG41bnFKWkdNZDkzeTVkNnFfcnVFX1ZUaDJ6NjJQSDJ4LWJ4WHR1ckZjWGtreXNqVjZMdFIxdnVESlEtSGNwQ1VZbE1WUF9SdDhSOWVtOUE5QXJzcG55TGU?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41SElqemduMnV4Zy10dUpZdk9ZQ1NwRWZfWGhaQl84SGp6dGVDZVJ1Q1ZMV0UtR0Zpd3Vfc2l5MlpZUzVGWURQcVkxemtXczVFVlNQdk9McEtxQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTUljTUNlcTZ5NmgwaGs3Wnl6TmltWGhtWnJBUW9jNjFHV3ZLT1lKcUJNQ0k0elllV2xIZEo2NmVMaUVJcUxkVmdiVnN1ZVdEdzBtZ2Z30gFWQVVfeXFMTmtNSWNNQ2VxNnk2aDBoazdaeXpOaW1YaG1ackFRb2M2MUdXdktPWUpxQk1DSTR6WWVXbEhkSjY2ZUxpRUlxTGRWZ2JWc3VlV0R3MG1nZnc?oc=5"
    ]
   },
   {
-   "t": "India offered tariff cuts on US farm products it already imports, and a report says India will retain a lower US tariff than competitors with full BTA talks to resume soon.",
-   "why": "Progress on the US trade deal bears on tariff risk for Indian exporters.",
+   "t": "Wall Street extended its rally to three days, with the S&P 500 up 1.46%, even as the US Senate passed AI chip export-control bills.",
+   "why": "A positive US lead supports Asian sentiment, while chip curbs matter for AI capital spending themes.",
    "refs": [
-    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMDBTOERYOTJRcERXdi1uUFRPcmRhXzRWamhLN2Jwb1JxNHZ4SDFieF9CMGx1RlVKanpjbnNfWFg2XzktMnU0T2d5YnZmSW1yS2xybDNZNE5Zcl9YcWJvOGV2dk5meWtic2RmQm1LcVZwMkFuMFFVbGtiMU1WMlFVMHVPMmJLU2stN0F5TkhZcHRldzVORDBXeUhBZDhRU0RRWDcxYWQtSGRCeElsdGRWTVpnbDBMOE5tVy1LNlNETS1tN0ExVE1wV0xoQ1RWanR6RXJZMGVwRGtkQ3d2U3VScFFxRVlneWFSNGVZbjJ6LTF3Rl9kd2E0X1h30gH_AUFVX3lxTFBGTmpHVnc4UjN5RXluUlZyNzBXY2x6blNnS3VXWTE4UXA2SWdnM3NzODBfQ0xKM0ZvRHhGbGlqRDBjYVlQVUV3U0RMN1FDYzctV2xxaURpeEk4RjFzQjNaTlpDUG5TVk9ZMWdvUkpjX0ktNEtVMUtoVFVjN1hNbkxMcUItV0czbjlSZ2ZvUzMtM1V1QVRVSmJqbWJqZ1p5SkU4eUU4eTkwZ1BocXVUeElzLURWN21WN01Ud29hRW1IZXd2Nk80aHlQdmpUZWZGRzRrbXJBNERRU0EyQ0hKRGt1d2d4Vjd4RlVqbGxRT2o5amxBemJxbTcwRTE4aGM0UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUHhoTWxyMnIweDZwaDZZVloxQzJtY1pucGkwbGV6Wk1BdmJRQk5fTzZTNHp2VDI3S3BlOTVPUHV2QkFmc0E5WTJVZlJnQ3Z0SkRVaC1vZXR0blFIcTYyNUNZck5CZHB3WGdrQzExblNWWG5CMklOdmxQaUoyV2Y5OFZTWWp5djAwSTZsMEZuOXpHdDlhU05FVnVKVEtWV1pINjVDY1dleWkzTW1tTWJMREJfLXNLdXE1NERJbFJkWW1tYjV0T2ZQT3FCRlBIRWZHd3IwYWVWUE5vVjU0ZHFjWHFDWmnSAesBQVVfeXFMTXN3TUJxSU1ISFF5amU5Z0pnWkxvRVJTb3A5WnVMSkZJQzZvdi1BV0FnWmFfX2V3dzVqQTQxVzRRV1pWMTFKSFJCTnpxTmxMVkZGLWZ4clJ5YmVhcGE0TzFfTGk2M3ZBSWdoRjZROHdGVkpCdXJWTDc2Rk54MGdkdl9lQ2FqUFh0STJQZTZEblpGM1JFVldLSXpna3gzcWtEUlZLS1FLQlRBVTh2U2RmQ0l5c3ZFa3Q3UTJKekY1Y3ZtYjJtQU8zcHd4cTNkcXZPbV96RTYxaUlNZHpkeTNVMkxQMzZjUlJVbEUxYw?oc=5"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlBHUGpYYmozS0M1NGMwdTdDbjVqUTByUk1KY3VxWGprTmpOV0g1S0tuV2tTTElKZDNwdENacUJEY3A3VlkwaDVxcGRlNW4tVkpYT2pYZi1la2ZkQWl5ZXBJRUpzRUg3MTRBUHZEZXJOOVI5M1h3NFNqdEt2dmUzcXoySW4wa05Bb19mSC1jWXhXNkRWY1RCaWdRcWFCWHFZNkoyNGlsQlRmTmdGcllUbWlIbVBmZUdSbVpCVg?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYV83dzVoVXJsY1hSdjhwc3RMcnNxd2tOck9kc1I0cUU1Tm1QUHFhZkk0VnNrTGpkeE16b192dUlVRTJhZHlWT0RqaG93c3JiTDM4NURkMzhFZXBFa0hUWENoNWV2dHdpdGtsTWVLeEEzMjVHNlFsVW1hdmpqSzB1RGFPWlBQY0JJMWcyV1RBbUJfcm9ONkdMZVJHQm1hWDFsLWZnT3gyX3I?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
    ]
   },
   {
-   "t": "Indian stock markets will be closed on Christmas Day, Dec 25.",
-   "why": "A holiday shortens the trading week and can thin volumes.",
+   "t": "India's interim US trade deal and the India-EU free trade deal are being described as political and trade wins, though export hurdles remain.",
+   "why": "Trade agreements bear on export-oriented sectors and tariff outlook.",
    "refs": [
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQWlUT2p1ZUdOVHp1VFpmaUR4dFJybkRJeU5XQjVFYlpxZlk1bGZFZHRBSmhoalo4T0hsZWlXMl93bnBUaUJJc2lXNDFRc3U0UVluUlVWZ2ItdlhpaFNob1NRUWdTUk9vYS1TVzM4QnpSNmE1V0s1OTY4TU1qY1paY0FVeU9kYVRObnR2RUlzbE55R3B6dDBlR2p1SnNDNWkxRUpSdzdMWEdFV1hpMWRIcHNCNEx0YVBNeXIyWmNhNHBTUVFjV3Bxbko4Q0tOaE1iWi0ybXMwQ0xoU09BeHc4N2h5eGdUbDBNU2FXZ2dmTXI0WThiVzlfcEFXUkJ0b3pkdUZ6WFZOS3VjY3JzSEHSAZMCQVVfeXFMTzczZGx3SUtDczVVdWlOZXZ4c1VFelVYV1E3Q2VPRUUyaGtvR2FfTWQzTjVuX3V0TEY2SnYzRVdlamRIMmRVdmRHWF9LRzFGRjNzY19DQWM1ZDF1WmQ1VDdSMnNkdlJGUkNVU25udk5XcjV2Vk9WcXp0b3RpVWQ1M2Jncjd3N1R1RTBSRVg2RzFLeVlsZmR5QUR3Wk5yRDVqaUFXUjhZZTYyUXBRNnQwc1JNUmo2c0t0SG1vNmFoa0lqX2QwWUZzLUozc0F2a3pTWGpnRmExNV9JRjRNTjB4amltNUxuYU9neElSaWRvaDNLOVZwbmh0c1BoTU96SzM0dUxvNjc0SThYdTB3ZUpZWnJXWHc?oc=5"
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2dBd0haNU42S1JUNGh5TWtrQUdNU29nekxOYkJmR1hSX29PaTdzaDFGdmdITmJ3VHRCWC1DaTVpVldST2paT1gzTy1WdDZTXzlpcEZHNmVOOGM5b2tUZGNDZFFRZzdOLWFFWklic2t4QnNQREVRMXY4bGxyNHM2N2NOeXhFck1mMFprcmZPd2lyQ0JvZEdVUW82ZVdpR2lhOWR3Wll2bC1Sd1gtUkI5WHZ1MzVTcmc5NnRPLXNSaEgyN2d3OTNvatIB0AFBVV95cUxQNUNlSHE1d29lWE5nTTYzOXB2bWZyTUtvUl9rQ0tTbWxSLVBpbjEtSDNvWVZ2LUlGY1JkcWxfc0RfVHhqZzlVYlRnUzRicU5sUnpzckh1akFCTHNPN0w4SUZ1N2hmbkktS2stZ1BteWstTml1dXhBb0RjSjVmSkwzVElpVVoxTXJhbGRGYWUxV1g2SFFGM1MxbV96NEo3MnFGeFFEdkEyQ2tZbURiSlJsNmVRN2VqYVFhTW9ZUW96cnB4a1JOV2t3WmlRS2RZY3la?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVHgza1Z0X25XSU44NnZsRmJlYlJMQUFNSkYxb1R1ajJZQjdTQmJJbzRDRElvUDBXeFhaTVA5TkNJcF94QUkxWk5CRzg3bGI4WmhkZHZmM1o1Q0NBeU9RT2h1RjFIalU4NHR1UmYtTFpnSUtXQVVIaHNLM0ZJQk13LUl2TVZjZkF2cEI0emluSzRLV0pVcjZ2TkJXd2k1VmJKNFJHX00zMkwyeC1VVTRURURPYjllRTBMWkNtSTBRRQ?oc=5"
    ]
   }
  ],
  "watch": [
-  "Indian exchanges closed on Dec 25 (Christmas Day)"
+  "RBI VRR auction on December 21",
+  "US GDP and PCE prices, flagged as key factors for the week ahead",
+  "House vote on the AI chip export-control bills on Monday"
  ]
 }
