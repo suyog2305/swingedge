@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "trackers": [
     {
       "id": "oil-fcl",
@@ -7,10 +7,10 @@
       "title": "Texas crude and Fineotex",
       "file": "oil-fcl.json",
       "stock": "FCL",
-      "updated": "2026-12-18",
-      "newest": "2026-12-18",
+      "updated": "2026-12-22",
+      "newest": "2026-12-22",
       "audit": "fails",
-      "errors": 2
+      "errors": 8
     },
     {
       "id": "memory-ebgng",
@@ -18,8 +18,8 @@
       "title": "Memory prices and GNG Electronics",
       "file": "memory-ebgng.json",
       "stock": "EBGNG",
-      "updated": "2026-12-18",
-      "newest": "2026-12-18",
+      "updated": "2026-12-22",
+      "newest": "2026-12-22",
       "audit": "partly",
       "errors": 0
     }
